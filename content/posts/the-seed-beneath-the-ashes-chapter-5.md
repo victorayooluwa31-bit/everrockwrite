@@ -6,7 +6,8 @@ summary: A drama about betrayal, failure, sacrifice, and the unexpected gift
   hidden in adversity.
 tags:
   - Lessonfromlife
-draft: true
+image: /uploads/mango-tree-storytime-gathering.png
+draft: false
 ---
 That evening, Daniel returned home to find Mr. Adeyemi waiting for him.
 
