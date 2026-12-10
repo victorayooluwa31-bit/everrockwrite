@@ -6,6 +6,7 @@ summary: A drama about betrayal, failure, sacrifice, and the unexpected gift
   hidden in adversity.
 tags:
   - Lessonfromlife
+image: /uploads/a-quiet-road-a-window-overlooking-a-landscape-or-another-image-suggesting-reflection..png
 draft: true
 ---
 A year later, Daniel had become an important part of the farm's operations.
