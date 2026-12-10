@@ -6,7 +6,8 @@ summary: A drama about betrayal, failure, sacrifice, and the unexpected gift
   hidden in adversity.
 tags:
   - Lessonfromlife
-draft: true
+image: /uploads/a-notebook-containing-handwritten-poetry-with-a-pen-resting-beside-it..png
+draft: false
 ---
 Five years later, Daniel established a foundation that provided training, mentorship, and small business opportunities for young entrepreneurs who had experienced business failure.
 
