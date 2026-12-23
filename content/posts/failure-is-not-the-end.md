@@ -1,6 +1,6 @@
 ---
 title: FAILURE IS NOT THE END
-category: Hope & Inspiration
+category: Personal Reflections
 date: 2026-12-23
 summary: Do not quit because your first attempt did not work. Some of the
   greatest artists, inventors, entrepreneurs, and achievers would never have
